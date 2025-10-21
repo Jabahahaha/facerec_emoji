@@ -1,0 +1,8 @@
+images = {
+    'neutral': cv2.imread('5anktmra08e41.jpg'),
+    'hands_up': cv2.imread('maxresdefault.jpg'),
+    'smile': cv2.imread('21-211190_happily-face-clash-royale-king-emote.png'),
+    'peace': cv2.imread('psa-never-use-this-emote-right-after-you-lose-v0-m3kvewinbpne1.webp'),  # Reuse image1 for now
+    'thumbs_up': cv2.imread('Screenshot_230221229-220204_Gallery.jpg'),  # Reuse image2 for now
+    'point': cv2.imread('a-of-a-smiling-chimpanzee-pointing-with-his-finger-on-a-black-background-the-monkey-points-his-finger-at-the-free-space-photo.jpg'),  # Reuse image3 for now
+}
